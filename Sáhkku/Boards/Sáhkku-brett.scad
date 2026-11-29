@@ -6,11 +6,11 @@
  * med 10mm mellom hver strek.
  */
 
-notasjon = true;
+notasjon = false;
 pi = 3.14159265;
-linjelengde = 60;
-linjebredde = .3;
-mellomrom_h = 19;
+linjelengde = 45;
+linjebredde = .25;
+mellomrom_h = 18;
 mellomrom_v = 9;
 linjeantall = 15;
 rader = 3;
@@ -139,8 +139,8 @@ module sahkkubrett(
     }
 }
 
-translate([60,50]) {
+translate([0,0]) {
     sahkkubrett();
 }
 
-//translate([30,30]) kryss();
+// translate([0,30]) kryss();
