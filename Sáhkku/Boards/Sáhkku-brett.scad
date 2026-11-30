@@ -8,7 +8,7 @@
 
 notasjon = false;
 pi = 3.14159265;
-linjelengde = 45;
+linjelengde = 50;
 linjebredde = .25;
 mellomrom_h = 18;
 mellomrom_v = 9;
