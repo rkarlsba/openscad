@@ -4,6 +4,10 @@
 // flat trykkflate (flens) på toppen og fase mellom flens og vegg.
 // Modellen er orientert for utskrift: flensen ligger på printbedet (z=0)
 // og skjærekanten peker opp. Snu den når du bruker den.
+//
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Lisensiert under GNU Affero General Public License v3.0 eller senere,
+// se https://www.gnu.org/licenses/agpl-3.0.html
 
 /* [SVG] */
 svg_file = "jallapepperkake.svg";

@@ -21,3 +21,8 @@ Etter hver endring i `pepperkakeform.scad`: lag ny `pepperkakeform.stl` med komm
 - Bruk *alltid* `{}` rundt blokker – `if`/`else`, `for`, moduler og
   transformasjoner (`translate`, `mirror`, `linear_extrude` osv.), også når
   blokka bare har ett barn.
+
+## Lisens
+
+GNU Affero General Public License v3.0 eller senere (AGPL-3.0-or-later).
+Se <https://www.gnu.org/licenses/agpl-3.0.html>.
