@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="jallapepperkake.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.60160489"
+     inkscape:cx="275.0975"
+     inkscape:cy="495.34172"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="opacity:0.94621;fill:#f9f9f9;fill-rule:evenodd;stroke:#000000;stroke-width:0.2"
+       d="m 48.377543,120.94386 c -4.837755,-22.429591 7.916325,-55.414279 7.916325,-55.414279 0,0 21.549998,-8.356121 24.188772,-10.5551 2.638774,-2.198981 25.94795,6.596939 31.6653,7.916326 5.71735,1.319387 -32.544891,59.372443 -32.544891,59.372443 0,0 17.591833,17.15203 -0.439796,22.86938 -18.031632,5.71735 -31.225506,58.05305 -37.822444,28.58673 -6.596938,-29.46632 7.036734,-52.7755 7.036734,-52.7755 z"
+       id="path1" />
+  </g>
+</svg>
