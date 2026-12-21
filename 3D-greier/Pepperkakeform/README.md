@@ -16,6 +16,18 @@ Render raskt med: `openscad --backend=manifold -o pepperkakeform.stl pepperkakef
 
 Etter hver endring i `pepperkakeform.scad`: lag ny `pepperkakeform.stl` med kommandoen over.
 
+## Fra bilde (PNG, JPEG, GIF, ...)
+
+`bilde2svg.sh` gjør om et bilde til SVG-omriss med ImageMagick og potrace
+(`brew install imagemagick potrace`):
+
+    ./bilde2svg.sh figur.png figur.svg 80     # 80 mm bred
+    openscad --backend=manifold -D 'svg_file="figur.svg"' -o figur.stl pepperkakeform.scad
+
+Mørke områder blir forma, og hull inni figuren fylles slik at bare
+ytterkanten brukes. Bildet bør ha én mørk figur på lys eller gjennomsiktig
+bakgrunn. Juster terskelen med et fjerde argument (prosent, standard 50).
+
 ## Kodestil
 
 - Bruk *alltid* `{}` rundt blokker – `if`/`else`, `for`, moduler og
