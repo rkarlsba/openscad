@@ -60,6 +60,9 @@ back_cover_filename = "heltec-v4-case-back-cover-simplified1.stl";
 //front_cover_filename = "heltec-v4-case-front-cover-simplified2.stl";
 //back_cover_filename = "heltec-v4-case-back-cover-simplified2.stl";
 
+kildehoyde = 8.1;
+kiledybde = 5;
+
 // }}}
 // Debug {{{
 
@@ -78,7 +81,7 @@ module jalladrit(asdf) {
 // }}}
 // module kile() {{{
 
-module kile(hoyde, dybde, bredde=0) {
+module kile(hoyde, dybde, bredde=0, retning=RIGHT) {
     //bredde  = 8;  // bredden på kilen
     //dybde   = 5;  // hvor langt kilen går ut på plata
     //hoyde   = 5; // hvor høyt den går opp på veggen
@@ -88,31 +91,33 @@ module kile(hoyde, dybde, bredde=0) {
     translate([0,hoyde/2+1,0]) {
         rotate([90, 0, 0]) {
             linear_extrude(hoyde) {
-                polygon([
-                    [0, 0],
-                    [0, _bredde],
-                    [dybde, 0]
-                ]);
+                if (retning == RIGHT) {
+                    polygon([
+                        [0, 0],
+                        [0, _bredde],
+                        [dybde, 0]
+                    ]);
+                } else if (retning == LEFT) {
+                    polygon([
+                        [0, 0],
+                        [dybde, 0],
+                        [dybde, _bredde]
+                    ]);
+                } else {
+                    assert(false,"Liker ikke den retninga der");
+                }
             }
         }
     }
 }
 
 /*
-                    polygon([
-                        [0, 0],
-                        [dybde, 0],
-                        [dybde, _hoyde]
-                    ]);
 */
 
 // }}}
-// module front_cover(filename) {{{
+// module front_cover(filename, tykkelse) {{{
 
-module front_cover(filename, tykkelse=3) {
-    kildehoyde = 8;
-    kiledybde = 5;
-
+module front_cover(filename, tykkelse) {
     union() {
         import(filename);
         translate([-35.2,-7.3,0]) {
@@ -121,19 +126,33 @@ module front_cover(filename, tykkelse=3) {
                 translate([-2.75,kildehoyde-2.1,tykkelse]) {
                     kile(kildehoyde, kiledybde);
                 }
+                translate([68.6,-3.56,tykkelse]) {
+                    kile(kildehoyde, kiledybde, retning=LEFT);
+                }
             }
         }
     }
 }
 
 // }}}
-// module back_cover(filename) {{{
+// module back_cover(filename, tykkelse) {{{
 
-module back_cover(filename) {
+module back_cover(filename, tykkelse) {
     union() {
         import(filename);
         translate([0,0,0]) {
-            // color("red") cube([2,2,5]);
+            color(colour) {
+                translate([33.53,-2.24,tykkelse]) {
+                    kile(kildehoyde-.1, kiledybde, retning=LEFT);
+                }
+            }
+        }
+        translate([0,0,0]) {
+            color(colour) {
+                translate([-38.18,-2.24,tykkelse]) {
+                    kile(kildehoyde-.1, kiledybde, retning=RIGHT);
+                }
+            }
         }
     }
 }
@@ -142,9 +161,9 @@ module back_cover(filename) {
 // main() {{{
 
 render(convexity=4){
-    front_cover(front_cover_filename);
+    back_cover(filename=back_cover_filename, tykkelse=2);
     translate([0,-30,0]) {
-        // back_cover(back_cover_filename);
+        // front_cover(filename=front_cover_filename, tykkelse=3);
     }
 }
 
